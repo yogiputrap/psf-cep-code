@@ -9,7 +9,7 @@ Reference implementation of a three-layer framework that turns shipment-level fi
 | **Language** | Python 3.11 or newer, CPU only |
 | **Core libraries** | CatBoost (with a scikit-learn fallback), SciPy HiGHS for the MILP, pandas, NumPy |
 | **Runs on** | Synthetic data generated on the fly; no confidential data needed |
-| **Companion dataset** | Anonymised shipments, private repository, access on request: https://github.com/yogiputrap/shipments_anon.parquet |
+| **Companion dataset** | Anonymised shipments, private repository, access on request: https://github.com/yogiputrap/psf-cep-dataset |
 
 ---
 
@@ -125,7 +125,7 @@ No licence has been chosen yet. Add one (and the final citation) before submissi
 ```bibtex
 @article{psf_cep_2025,
   title   = {Hidden Failures and Upstream Limits: Slot-Aware Risk Prediction and Scheduling for First-Attempt Delivery in Courier, Express and Parcel Logistics},
-  author  = {Hidayat and Pratama},
+  author  = {Hidayat, Fadhil and Pratama, Yogi Putra and Supangkat, Suhono Harso and Arman, Arry Akhmad and Mahardini, Ladzwina and Alunjati, Figo Agil and Fatayat, Mega},
   journal = {IEEE Access},
   note    = {Under preparation; complete the entry before submission}
 }
